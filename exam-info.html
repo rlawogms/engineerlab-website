@@ -78,6 +78,22 @@ a { color: inherit; }
 .section-title { color: #fff; font-size: 22px; font-weight: 800; text-align: center; margin-bottom: 36px; }
 
 .exam-card { background: #141414; border: 1px solid #2a2a2a; border-radius: 16px; padding: 28px 26px; margin-bottom: 20px; }
+.why-now-list { max-width: 640px; margin: 0 auto 28px; color: rgba(255,255,255,0.75); font-size: 14px; line-height: 2; padding-left: 20px; }
+.why-now-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 36px; }
+.why-now-box { background: #141414; border: 1px solid #2a2a2a; border-radius: 12px; padding: 18px 20px; font-size: 13px; color: rgba(255,255,255,0.75); line-height: 1.8; }
+.why-now-table-title { color: #fff; font-size: 16px; font-weight: 800; text-align: center; margin: 0 0 16px; }
+.timeline { margin: 16px auto 0; max-width: 820px; }
+.timeline-track { display: flex; justify-content: space-between; align-items: flex-end; padding: 0 6px 16px; border-bottom: 2px solid #2a2a2a; }
+.timeline-point { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.timeline-dot { background: #141414; border: 2px solid #D4AF37; color: #fff; font-size: 12.5px; font-weight: 700; width: 52px; height: 52px; border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+.timeline-tag { background: #D4AF37; color: #0A0A0A; font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 12px; white-space: nowrap; }
+.timeline-phases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 22px; }
+.timeline-phase { text-align: center; font-size: 12.5px; color: rgba(255,255,255,0.65); line-height: 1.7; }
+@media (max-width: 680px) {
+  .why-now-grid { grid-template-columns: 1fr; }
+  .timeline-track { flex-wrap: wrap; row-gap: 16px; justify-content: center; border-bottom: none; }
+  .timeline-phases { grid-template-columns: 1fr; }
+}
 .exam-card h2 { color: #fff; font-size: 19px; font-weight: 800; margin-bottom: 4px; }
 .exam-card .exam-sub { color: rgba(255,255,255,0.5); font-size: 12.5px; margin-bottom: 18px; }
 .exam-card h3 { color: #D4AF37; font-size: 14px; font-weight: 800; margin: 18px 0 10px; }
@@ -175,6 +191,50 @@ a { color: inherit; }
   <a href="#fire">소방설비기사</a>
   <a href="#schedule">2026년 시험일정</a>
 </div>
+
+<section class="section">
+  <div class="section-eyebrow">WHY NOW</div>
+  <div class="section-title">지금, 전기·소방 자격증을 준비해야 하는 이유</div>
+  <ul class="why-now-list">
+    <li>전기·소방 분야 자격증 수요 지속 증가</li>
+    <li>자격증 병행 취득 확대 — 전기+소방 쌍기사, 실무 교육 등</li>
+  </ul>
+  <div class="why-now-grid">
+    <div class="why-now-box">첨단산업 전력수요 급증, 취업 용이 등으로 전기 자격 취득 수요 지속 증가세</div>
+    <div class="why-now-box">대형화재사고 안전 규제 강화, 법적 의무 고용 등으로 소방 취득 수요 증가세</div>
+    <div class="why-now-box">관리사 '27년 1월 응시자격 완화, 과목 축소<br>- 소방설비기사 취득 후 실무 2년 이상 폐지<br>- 5과목 → 4과목(이론↓, 실무↑)</div>
+    <div class="why-now-box">'27년 1월부터 응시자격 완화, 건축물 대형화·데이터센터 증가, 법적 필수 선임 규정 강화 → 쌍기사 필수 종목으로 밝은 전망</div>
+  </div>
+  <h3 class="why-now-table-title">응시인원수 (2025년 기준)</h3>
+  <div class="exam-table scroll-wrap">
+    <table class="exam-table">
+      <tr><th>전기기사(필기)</th><td>64,080명</td></tr>
+      <tr><th>전기산업기사(필기)</th><td>33,021명</td></tr>
+      <tr><th>전기기능사(필기)</th><td>67,010명</td></tr>
+      <tr><th>소방설비기사-전기(필기)</th><td>33,756명</td></tr>
+      <tr><th>소방설비기사-기계(필기)</th><td>22,919명</td></tr>
+      <tr><th>소방안전관리자2급(필기)</th><td>51,645명</td></tr>
+    </table>
+  </div>
+
+  <h3 class="why-now-table-title" style="margin-top:40px;">최종합격 목표, 확실한 달성을 위해 지금이 최적기</h3>
+  <div class="timeline">
+    <div class="timeline-track">
+      <div class="timeline-point"><span class="timeline-tag">START</span><span class="timeline-dot">10월</span></div>
+      <div class="timeline-point"><span class="timeline-dot">11월</span></div>
+      <div class="timeline-point"><span class="timeline-dot">12월</span></div>
+      <div class="timeline-point"><span class="timeline-dot">1월</span></div>
+      <div class="timeline-point"><span class="timeline-tag">1회 필기</span><span class="timeline-dot">2월</span></div>
+      <div class="timeline-point"><span class="timeline-dot">3월</span></div>
+      <div class="timeline-point"><span class="timeline-tag">1회 실기</span><span class="timeline-dot">4월</span></div>
+    </div>
+    <div class="timeline-phases">
+      <div class="timeline-phase">필기 이론 집중 공략<br>+ 실기 연계 이론 학습</div>
+      <div class="timeline-phase">필기 문제풀이 집중<br>+ CBT 실전 훈련</div>
+      <div class="timeline-phase">실기 문제풀이 집중<br>+ 서술형 실전 대비</div>
+    </div>
+  </div>
+</section>
 
 <section class="section">
   <div class="section-eyebrow">EXAM INFO</div>
