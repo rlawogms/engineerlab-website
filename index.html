@@ -181,6 +181,20 @@ a { color: inherit; }
 .section-sub { font-size: 14px; color: #888; margin-top: 10px; }
 .section-sub.on-dark { color: rgba(255,255,255,0.55); }
 
+.brand-origin-section { background: #0A0A0A; padding: 56px 32px 64px; text-align: center; }
+.brand-origin-eyebrow { color: #F0D375; font-size: 16px; font-weight: 800; margin-bottom: 32px; }
+.brand-origin-eyebrow b { color: #fff; }
+.brand-origin-grid { display: flex; justify-content: center; align-items: center; gap: 56px; flex-wrap: wrap; max-width: 760px; margin: 0 auto; }
+.brand-origin-item { text-align: center; }
+.brand-origin-label { color: #bbb; font-size: 13px; font-weight: 700; margin-bottom: 8px; }
+.brand-origin-name { color: #fff; font-size: 22px; font-weight: 800; line-height: 1.4; }
+.brand-origin-desc { color: #bbb; font-size: 13px; font-weight: 600; margin-top: 6px; }
+.brand-origin-divider { width: 1px; height: 64px; background: rgba(255,255,255,0.15); }
+@media (max-width: 680px) {
+  .brand-origin-grid { gap: 28px; }
+  .brand-origin-divider { display: none; }
+}
+
 .coupon-section {
   background: linear-gradient(135deg, #FF7A3D, #FF2E93);
   padding: 56px 32px; text-align: center; color: #fff;
@@ -394,6 +408,23 @@ a { color: inherit; }
     <div class="trust-badge"><div class="trust-badge-title">한국전력공사<br>공식업무협약</div><div class="trust-badge-num">MOU</div></div>
   </div>
 </div>
+
+<section class="brand-origin-section">
+  <div class="brand-origin-eyebrow">"<b>태생부터 다른</b>" 엔지니어랩 소개</div>
+  <div class="brand-origin-grid">
+    <div class="brand-origin-item">
+      <div class="brand-origin-label">편입교육 1위</div>
+      <div class="brand-origin-name">아이비김영</div>
+      <div class="brand-origin-desc">기술자격증 교육 대표 브랜드</div>
+    </div>
+    <div class="brand-origin-divider"></div>
+    <div class="brand-origin-item">
+      <div class="brand-origin-label">교육서비스 1위</div>
+      <div class="brand-origin-name">메가스터디교육</div>
+      <div class="brand-origin-desc">DNA 탑재</div>
+    </div>
+  </div>
+</section>
 
 <section class="coupon-section">
   <div class="coupon-eyebrow">기술자격증 전문! 엔지니어랩에서 준비한 —</div>
