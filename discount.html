@@ -184,8 +184,14 @@ a { color: inherit; }
 .shot-step-body { min-width: 0; }
 .shot-step-body h3 { color: #fff; font-size: 15.5px; font-weight: 800; margin-bottom: 8px; }
 .shot-step-body p { color: rgba(255,255,255,0.65); font-size: 13.5px; line-height: 1.8; margin-bottom: 10px; }
-.shot-step-body img { width: 100%; max-width: 460px; border-radius: 10px; border: 1px solid #2a2a2a; display: block; }
+.shot-step-body img { width: 100%; max-width: 460px; border-radius: 10px; border: 1px solid #2a2a2a; display: block; cursor: zoom-in; }
 .shot-step-caption { font-size: 12px; color: rgba(255,255,255,0.4); margin-top: 6px; }
+
+#img-lightbox { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.88); z-index: 9999; cursor: zoom-out; align-items: center; justify-content: center; padding: 24px; }
+#img-lightbox.active { display: flex; }
+#img-lightbox img { max-width: 92vw; max-height: 92vh; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.5); }
+#img-lightbox .lightbox-close { position: absolute; top: 18px; right: 24px; color: #fff; font-size: 34px; line-height: 1; cursor: pointer; }
+.coupon-notes img { cursor: zoom-in; }
 
 #signup-guide, #mobile-signup-guide { background: #fff; }
 #signup-guide .section-title, #mobile-signup-guide .section-title { color: #1a1a1a; }
@@ -481,6 +487,26 @@ a { color: inherit; }
 <button class="top-btn" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="맨 위로">
   <i class="ti ti-arrow-up"></i>
 </button>
+
+<div id="img-lightbox"><span class="lightbox-close">&times;</span><img id="img-lightbox-img" src="" alt=""></div>
+
+<script>
+  (function() {
+    var lightbox = document.getElementById('img-lightbox');
+    var lightboxImg = document.getElementById('img-lightbox-img');
+    document.querySelectorAll('.shot-step-body img, .coupon-notes img').forEach(function(img) {
+      img.addEventListener('click', function() {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('active');
+      });
+    });
+    lightbox.addEventListener('click', function() {
+      lightbox.classList.remove('active');
+      lightboxImg.src = '';
+    });
+  })();
+</script>
 
 <script>
   (function() {
